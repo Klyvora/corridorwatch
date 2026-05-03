@@ -1,0 +1,22 @@
+# Node
+node_modules/
+.turbo/
+dist/
+build/
+
+# Next.js
+.next/
+out/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

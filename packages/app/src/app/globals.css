@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: #060a12; }
+::-webkit-scrollbar-thumb { background: #182035; border-radius: 3px; }
+
+@layer components {
+  .card { @apply bg-cw-card border border-cw-border rounded-xl p-5; }
+  .btn { @apply font-semibold px-4 py-2 rounded-lg text-sm transition-colors duration-150 disabled:opacity-40 disabled:cursor-not-allowed; }
+  .btn-primary { @apply btn bg-cw-blue hover:bg-blue-500 text-white; }
+  .btn-ghost { @apply btn border border-cw-border hover:border-cw-blue text-cw-muted hover:text-white; }
+  .select { @apply bg-cw-card border border-cw-border text-white rounded-lg px-3 py-2 text-sm focus:outline-none focus:border-cw-blue transition-colors; }
+  .badge { @apply text-xs font-medium px-2 py-0.5 rounded-full; }
+  .status-up { @apply text-cw-green; }
+  .status-down { @apply text-cw-red; }
+  .status-slow { @apply text-cw-amber; }
+}

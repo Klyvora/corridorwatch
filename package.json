@@ -1,0 +1,30 @@
+{
+  "name": "corridorwatch",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Live fee and FX rate comparison dashboard for Stellar anchors",
+  "author": "mubking <https://github.com/mubking>",
+  "license": "MIT",
+  "packageManager": "npm@10.8.2",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Klyvora/corridorwatch.git"
+  },
+  "workspaces": ["packages/*"],
+  "scripts": {
+    "build": "turbo build",
+    "dev": "turbo dev",
+    "lint": "turbo lint",
+    "test": "turbo test",
+    "clean": "turbo clean",
+    "api": "npm run dev --workspace=packages/api",
+    "app": "npm run dev --workspace=packages/app"
+  },
+  "devDependencies": {
+    "turbo": "^2.3.3",
+    "typescript": "^5.6.3"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
